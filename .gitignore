@@ -1,0 +1,55 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IGNORAR SOLO LAS SEMANAS (tu basura del curso)
+semana02/
+semana03/
+semana04/
+semana05/
+semana06/
+semana07/
+semana08/
+semana09/
+semana10/
+semana11/
+semana12/
+semana13/
+semana14/
+SEMANAA14/
+
+# 🔥 NUNCA PONGAS ESTO AQUÍ:
+# *  ← ESTO ERA LO QUE ROMPÍA TODO
